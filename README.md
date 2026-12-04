@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <strong>Full-screen real-time life simulator, Street Bistro business sandbox, and 3D Pocket Arcade — playable free in your browser in 6 languages.</strong>
+  <strong>Full-screen real-time life simulator, Street Bistro business sandbox, and 3D Pocket Arcade — playable free in your browser in 5 languages.</strong>
 </p>
 
 <p align="center">
@@ -14,7 +14,7 @@
 
 ---
 
-## Play Instantly (No Sign-Up, 6 Languages)
+## Play Instantly (No Sign-Up, 5 Languages)
 
 | Language | Direct Play URL |
 | :--- | :--- |
@@ -23,7 +23,6 @@
 | Português (BR) | [flarelodge.com/pt-BR/](https://flarelodge.com/pt-BR/?utm_source=github&utm_medium=referral&utm_campaign=v14_showcase_ptbr) |
 | 日本語 | [flarelodge.com/ja/](https://flarelodge.com/ja/?utm_source=github&utm_medium=referral&utm_campaign=v14_showcase_ja) |
 | Deutsch | [flarelodge.com/de/](https://flarelodge.com/de/?utm_source=github&utm_medium=referral&utm_campaign=v14_showcase_de) |
-| 中文 | [flarelodge.com/zh/](https://flarelodge.com/zh/?utm_source=github&utm_medium=referral&utm_campaign=v14_showcase_zh) |
 
 ---
 
@@ -51,7 +50,7 @@
 
 ## Real Gameplay Shorts (9:16 Direct Downloads)
 
-Captured directly from live browser gameplay (1080×1920, 30 fps, H.264 + AAC):
+- **Deutsch · Drei Minispiele in 16 Sekunden** — [Gameplay mit deutschen Untertiteln](media/arcade-de.mp4) · [Turmbau spielen](https://flarelodge.com/de/?entry=stack&utm_source=github&utm_medium=referral&utm_campaign=arcade_de_dec04)
 
 - **Español — 3x3 Slot Real Gameplay (17.0s, 3.05 MB)**:
   [Download flareworld-v14-shorts-slot-es.mp4](https://github.com/trangnhubghhh165-lang/flareworld/releases/download/v14.0-shorts/flareworld-v14-shorts-slot-es.mp4)
@@ -59,16 +58,6 @@ Captured directly from live browser gameplay (1080×1920, 30 fps, H.264 + AAC):
   [Download flareworld-v14-shorts-bistro-pt-br.mp4](https://github.com/trangnhubghhh165-lang/flareworld/releases/download/v14.0-shorts/flareworld-v14-shorts-bistro-pt-br.mp4)
 
 Release archive: [v14.0-shorts](https://github.com/trangnhubghhh165-lang/flareworld/releases/tag/v14.0-shorts)
-
----
-
-## 中文简介
-
-<p align="center">
-  <img src="media/promo-social-1200x630-zh.png" alt="FlareWorld v14 中文实机展示" width="760" />
-</p>
-
-《FlareWorld v14》是一款免登录、浏览器 1 秒即玩的 6 语言全屏实时模拟人生与创业经营合集：体验四季天气变化、买房与再融资博弈、街头餐厅实盘调价对冲经营以及 3D 口袋游艺盒。立即体验：[flarelodge.com/zh/](https://flarelodge.com/zh/?utm_source=github&utm_medium=referral&utm_campaign=v14_showcase_zh)。
 
 ---
 
