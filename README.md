@@ -30,7 +30,7 @@
 
 - **Full-Screen Four-Season Real-Time World (`100dvh`)**: Dynamic spring, summer, autumn, and winter weather particles and temperatures with adjustable time speeds (`1s = 1 day / 1 week / 1 month / 1 year`).
 - **Life & Housing Cash-Flow Simulation**: Rent vs. mortgage decisions, interest-rate refinancing, suburban home upgrades, pet companions, and six distinct endings.
-- **Street Bistro Business Sandbox**: Open a neighborhood street restaurant and tune menu pricing, ingredient hedging, staffing, and delivery split in real time under shifting seasonal weather and rush-hour tips.
+- **Street Bistro Business Sandbox**: Open a neighborhood street restaurant and tune menu pricing, ingredient hedging, staffing, and delivery split in real time under shifting seasonal weather and rush-hour tips. Compare the game with the [FlarePlan food truck business plan](https://flareplan.com/reports/food-truck-business-plan/?utm_source=github&utm_medium=referral&utm_campaign=bistro_showcase).
 - **3D Pocket Arcade Lounge**: Play 3x3 reel slot spins and arcade challenges directly inside the same sandbox economy.
 - **Offline-Ready Companion**: Built for instant mobile-first browser play (plus offline Android edition).
 
