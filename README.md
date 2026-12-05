@@ -10,6 +10,7 @@
 
 <p align="center">
   <a href="https://flarelodge.com/?utm_source=github&utm_medium=referral&utm_campaign=v14_showcase"><strong>Play Free Now at flarelodge.com</strong></a>
+  · <a href="https://flarelodge.itch.io/flareworld-real-data-life-sim-pocket-arcade">Play FlareWorld on itch.io</a>
 </p>
 
 ---
